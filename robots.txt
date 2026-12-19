@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://damo2024.github.io/growthdaily-pages/sitemap.xml

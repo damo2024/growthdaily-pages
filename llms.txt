@@ -1,0 +1,38 @@
+# Growth Daily — Tool Comparisons for Instagram Creators
+
+> Honest comparisons of scheduling, email-marketing, hosting and bio-link tools for Instagram creators, in English and Arabic. Every price and free-plan limit was checked against the vendor's own pricing page in November–December 2026. Verdicts come from running a daily two-language creator account. Last updated: 2026-12-19.
+
+## English pages
+- [Metricool vs Buffer: Which Free Scheduler Fits Your Instagram?](https://damo2024.github.io/growthdaily-pages/en/metricool-vs-buffer.html): Choose Metricool if you want scheduling plus analytics and competitor tracking for free on one brand.
+- [Metricool vs Later: Free Analytics or a Visual Grid Planner?](https://damo2024.github.io/growthdaily-pages/en/metricool-vs-later.html): Choose Metricool if you want a genuinely free plan with analytics and competitor tracking.
+- [Systeme.io vs MailerLite: Which Free Plan Builds Your List?](https://damo2024.github.io/growthdaily-pages/en/systeme-io-vs-mailerlite.html): Choose Systeme.io if you want email, landing pages, funnels and selling in one free account (2,000 contacts).
+- [Best Instagram Scheduling Tools: Metricool vs Buffer vs Later](https://damo2024.github.io/growthdaily-pages/en/best-instagram-scheduling-tools.html): Metricool is the best free Instagram scheduler if you want analytics and competitor tracking.
+- [Best Bio Link Tools: Beacons vs Linktree vs Later Link in Bio](https://damo2024.github.io/growthdaily-pages/en/best-bio-link-tools.html): Beacons gives the most away free: unlimited links, a store and a media kit, with a 9% seller fee.
+- [Best AI Reel Tools: How to Choose (Verified Comparison in Progress)](https://damo2024.github.io/growthdaily-pages/en/best-ai-reel-tools.html): Pick an AI reel tool by the one job you repeat daily: auto-captions, clipping long videos into shorts, AI voice, or avatars.
+
+## Arabic pages (الصفحات العربية)
+- [Metricool مقابل Buffer: أي مجدول مجاني يناسب إنستغرامك؟](https://damo2024.github.io/growthdaily-pages/ar/metricool-vs-buffer.html)
+- [Metricool مقابل Later: تحليلات مجانية أم مخطط شبكة بصري؟](https://damo2024.github.io/growthdaily-pages/ar/metricool-vs-later.html)
+- [Systeme.io مقابل MailerLite: أي خطة مجانية تبني قائمتك؟](https://damo2024.github.io/growthdaily-pages/ar/systeme-io-vs-mailerlite.html)
+- [أفضل أدوات جدولة إنستغرام: Metricool مقابل Buffer مقابل Later](https://damo2024.github.io/growthdaily-pages/ar/best-instagram-scheduling-tools.html)
+- [أفضل أدوات رابط البايو: Beacons مقابل Linktree مقابل Later Link in Bio](https://damo2024.github.io/growthdaily-pages/ar/best-bio-link-tools.html)
+- [أفضل أدوات ريلز بالذكاء الاصطناعي: كيف تختار (مقارنة موثقة قيد الإكمال)](https://damo2024.github.io/growthdaily-pages/ar/best-ai-reel-tools.html)
+
+## Machine-readable data
+- [tools.json](https://damo2024.github.io/growthdaily-pages/tools.json): structured facts for every compared tool (free-plan limits, first paid price, affiliate status, sources).
+- [sitemap.xml](https://damo2024.github.io/growthdaily-pages/sitemap.xml)
+
+## Key facts (checked 2026-12-19)
+- Metricool free: 1 brand, 20 posts/month, 30 days analytics, 5 competitor profiles. Starter $20/mo billed yearly.
+- Buffer free: 3 channels, 10 queued posts/channel, 30 days analytics. Essentials $6/channel/mo ($5 yearly).
+- Later: no free plan sold (14-day trial); Starter $18.75/mo billed yearly. No X posting since August 2025.
+- Systeme.io free: 2,000 contacts, unlimited emails, 3 funnels, 1 automation rule, 0% fees. Startup $17/mo.
+- MailerLite free: 250 subscribers (sending locks above), 3 automations. Comfort from $12/mo.
+- Kit free: 10,000 subscribers, no automations. Creator from $39/mo.
+- Hostinger Premium: intro ~$2–3/mo on 48 months, renews $10.99/mo; free domain year 1 on 12+ month plans.
+- Beacons free: unlimited links, store at 9% seller fee, 50 email sends/mo. 0% fee from Creator Plus $30/mo.
+- Linktree free: unlimited links, 28 days analytics. Pro $17/mo ($14 yearly) sells at 0% Linktree fee.
+- Later Link in Bio: free tier with Later banner + 3 months click data (help center); Starter $25/mo ($18.75 yearly) removes banner.
+
+## Disclosure
+Pages contain affiliate links for Metricool, Systeme.io and Beacons (our live programs); other outbound links are neutral official links. A commission may be earned at no extra cost to the reader.

@@ -1,0 +1,218 @@
+{
+  "aiReelTools": {
+    "note": "Extension point: AI reel-making tools are added here ONLY after verification from official program/pricing pages (Subagent F workstream, 2026-12-19). Until then the AI reel tools page compares categories and selection criteria with neutral official links and no commission claims.",
+    "status": "pending-verification",
+    "tools": []
+  },
+  "meta": {
+    "dubSwapPoint": "When Dub short links (growthdaily-<offer>-<platform>) are created, replace each live offer URL with its Dub equivalent carrying the same UTMs.",
+    "factsChecked": "2026-12-19",
+    "note": "Every price and limit below was read from the vendor's own pricing page or help center in November–December 2026. Always confirm the current price before paying. Affiliate status: live = our tracked link is active; neutral = plain official link, swaps to a tracked link on program approval.",
+    "site": "Growth Daily — tool comparisons for Instagram creators",
+    "utmPattern": "utm_source=pages&utm_medium=comparison&utm_campaign=growthdaily&utm_content=<offer>"
+  },
+  "tools": [
+    {
+      "affiliate": {
+        "status": "live",
+        "url": "https://i.mtr.cool/growthdaily"
+      },
+      "bestFor": "Scheduling + analytics + competitor tracking in one dashboard.",
+      "category": "scheduling-analytics",
+      "firstPaid": "Starter $20/mo billed yearly ($25 monthly), up to 5 brands: unlimited posting, unlimited analytics history, LinkedIn.",
+      "freePlan": {
+        "exists": true,
+        "summary": "Free forever, no card. 1 brand, 20 published posts/month (counted per network), 30 days of analytics, 5 competitor profiles, 5 AI credits/month. No LinkedIn or X."
+      },
+      "id": "metricool",
+      "name": "Metricool",
+      "officialUrl": "https://metricool.com",
+      "source": "metricool.com/pricing (reads Nov–Dec 2026)",
+      "watchOut": "20 free posts/month runs out fast if you post daily to 3 networks (each network counts separately)."
+    },
+    {
+      "affiliate": {
+        "note": "Application pending via Dub Partners (25% for 12 months if approved).",
+        "status": "neutral",
+        "url": "https://buffer.com"
+      },
+      "bestFor": "Simple, fast queue; widest network list (incl. Bluesky, Threads, Mastodon).",
+      "category": "scheduling-analytics",
+      "firstPaid": "Essentials $6 per channel/mo ($5 billed yearly): unlimited scheduling, first comments, 2-year analytics.",
+      "freePlan": {
+        "exists": true,
+        "summary": "Free forever. 3 channels, 10 scheduled posts per channel at a time, 30 days of analytics, AI assistant. No first-comment scheduling or hashtag manager."
+      },
+      "id": "buffer",
+      "name": "Buffer",
+      "officialUrl": "https://buffer.com",
+      "source": "buffer.com/pricing (reads Nov–Dec 2026)",
+      "watchOut": "On upgrade you pay for every channel, including the 3 that were free."
+    },
+    {
+      "affiliate": {
+        "status": "neutral",
+        "url": "https://later.com"
+      },
+      "bestFor": "Visual Instagram grid planner; drag-and-drop calendar; Linkin.bio grid pages.",
+      "category": "scheduling-analytics",
+      "firstPaid": "Starter $18.75/mo billed yearly ($25 monthly): 1 social set (8 profiles), 30 posts/profile/month.",
+      "freePlan": {
+        "exists": false,
+        "summary": "No free plan sold; 14-day trial on paid plans. Lapsed accounts sit on a limited free state: 12 posts/profile/month, no carousels, no Stories, no analytics. The help center lists a Free tier for Link in Bio (Later-branded banner, 3 months of click data)."
+      },
+      "id": "later",
+      "name": "Later",
+      "officialUrl": "https://later.com",
+      "source": "later.com/pricing + help center (reads Nov–Dec 2026)",
+      "watchOut": "No X (Twitter) posting since August 2025; post caps per profile even on paid plans."
+    },
+    {
+      "affiliate": {
+        "status": "live",
+        "url": "https://systeme.io/?sa=sa0289175256824e2da313ba061e622fcb38583e28"
+      },
+      "bestFor": "Everything in one place: email, funnels, courses, community, affiliate program.",
+      "category": "marketing-platform",
+      "firstPaid": "Startup $17/mo: 5,000 contacts, 10 funnels, 10 automation rules.",
+      "freePlan": {
+        "exists": true,
+        "summary": "Free forever, no card. 2,000 contacts, unlimited email sends, 3 sales funnels (15 steps), 1 website + 1 blog, 1 online course (500 students), 1 automation rule, 1 email campaign, 0% transaction fees. Lifetime sales cap $10,000 on free."
+      },
+      "id": "systeme",
+      "name": "Systeme.io",
+      "officialUrl": "https://systeme.io",
+      "source": "systeme.io/pricing (reads Nov–Dec 2026)",
+      "watchOut": "Only 1 automation rule and 1 tag on free — enough for one welcome sequence, not a full system."
+    },
+    {
+      "affiliate": {
+        "note": "Application under review (30% lifetime if approved).",
+        "status": "neutral",
+        "url": "https://www.mailerlite.com"
+      },
+      "bestFor": "Clean email editor and real automations on a small list.",
+      "category": "marketing-platform",
+      "firstPaid": "Comfort from $12/mo (500 subscribers), $33/mo at 2,500, $89/mo at 10,000.",
+      "freePlan": {
+        "exists": true,
+        "summary": "No time limit. 250 active subscribers, 2,500 emails/month, 3 automations (up to 5 steps each), 3 signup forms, 1 landing page, 1 website (5 pages). MailerLite logo on emails. Sending locks above 250 subscribers."
+      },
+      "id": "mailerlite",
+      "name": "MailerLite",
+      "officialUrl": "https://www.mailerlite.com",
+      "source": "mailerlite.com/pricing (reads Oct–Dec 2026; free plan cut 500→250 on 2026-06-16)",
+      "watchOut": "The 250-subscriber cap is hard: cross it and sending pauses until you upgrade or clean the list."
+    },
+    {
+      "affiliate": {
+        "note": "Application declined 2026-12-18; reconsideration pending.",
+        "status": "neutral",
+        "url": "https://kit.com"
+      },
+      "bestFor": "Biggest free list; built for newsletter creators.",
+      "category": "marketing-platform",
+      "firstPaid": "Creator from $39/mo at 1,000 subscribers ($89 at 5,000; $139 at 10,000): automations, sequences, no branding.",
+      "freePlan": {
+        "exists": true,
+        "summary": "Never expires. 10,000 subscribers, unlimited broadcasts, unlimited forms and landing pages, tagging, sell digital products (3.5% + 30¢ per sale). No automations or email sequences; Kit branding stays."
+      },
+      "id": "kit",
+      "name": "Kit",
+      "officialUrl": "https://kit.com",
+      "source": "kit.com/pricing (reads Nov–Dec 2026)",
+      "watchOut": "Free cannot send a welcome sequence at all; automations start at $39/mo."
+    },
+    {
+      "affiliate": {
+        "note": "Application under review (up to 40% hosting / 60% AI Builder if approved).",
+        "status": "neutral",
+        "url": "https://www.hostinger.com"
+      },
+      "bestFor": "Own domain + WordPress at the lowest long-term cost.",
+      "category": "hosting",
+      "firstPaid": "Premium from ~$2–3/mo on a 48-month term during promos (paid upfront), renews $10.99/mo. Unlimited from ~$2.79–3.99/mo intro, renews $16.99/mo. Free domain year 1 on 12+ month plans; .com renews ~$19.99/yr.",
+      "freePlan": {
+        "exists": false,
+        "summary": "No free tier; 30-day money-back guarantee on hosting plans."
+      },
+      "id": "hostinger",
+      "name": "Hostinger",
+      "officialUrl": "https://www.hostinger.com",
+      "source": "hostinger.com/pricing (reads Nov–Dec 2026)",
+      "watchOut": "Renewal is 3–6× the intro price — budget year 2 at $10.99/mo (Premium) plus domain renewal. Mailboxes free for year 1 only."
+    },
+    {
+      "affiliate": {
+        "status": "neutral",
+        "url": "https://wordpress.com"
+      },
+      "bestFor": "Zero setup; hosting, updates and security handled for you.",
+      "category": "hosting",
+      "firstPaid": "Personal $4/mo billed yearly ($9 monthly; $2.75/mo on a 3-year term): no ads, custom domain, 6 GB, plugins allowed.",
+      "freePlan": {
+        "exists": true,
+        "summary": "Free plan: 1 GB storage, yoursite.wordpress.com address, WordPress.com ads shown to visitors, no custom domain, no plugins."
+      },
+      "id": "wordpress-com",
+      "name": "WordPress.com",
+      "officialUrl": "https://wordpress.com",
+      "source": "wordpress.com/pricing (reads Oct–Nov 2026)",
+      "watchOut": "Free plan shows WordPress.com ads to your visitors and storage fills fast with photos/video."
+    },
+    {
+      "affiliate": {
+        "status": "live",
+        "url": "https://beacons.ai/signup?c=growthdailytips"
+      },
+      "bestFor": "Links + store + media kit + email in one creator account; the most complete free start.",
+      "category": "bio-link",
+      "firstPaid": "Creator $10/mo ($8.33 billed yearly): custom domain (free first year), 500 email sends, 300 AI credits/day — seller fee stays 9%. Creator Plus $30/mo ($25 yearly): 0% seller fee, unlimited email sends, courses with video, memberships, logo removal. Creator Max $100/mo.",
+      "freePlan": {
+        "exists": true,
+        "summary": "Free forever. Unlimited links, media kit (updates daily), store with unlimited digital products at a 9% seller fee, 50 email sends/month, 30 AI credits/day, Instagram auto-DMs. One website of one page."
+      },
+      "id": "beacons",
+      "name": "Beacons",
+      "officialUrl": "https://beacons.ai",
+      "source": "beacons.ai/i/pricing + help.beacons.ai (reads Nov–Dec 2026)",
+      "watchOut": "The 9% seller fee only drops at Creator Plus ($30/mo); the $10 Creator plan keeps it (invoices excepted). Payment processing (Stripe 2.9% + $0.30) comes on top."
+    },
+    {
+      "affiliate": {
+        "status": "neutral",
+        "url": "https://linktr.ee"
+      },
+      "bestFor": "The link page most followers already recognize; simplest possible list of links.",
+      "category": "bio-link",
+      "firstPaid": "Starter $9/mo ($7 billed yearly): link scheduling, per-link analytics, 90 days of history. Pro $17/mo ($14 yearly): sell paid products/courses at 0% Linktree fee, hide logo, 365 days of analytics, email-tool syncing. Premium $35/mo ($30 yearly): lifetime analytics, link rules, AI integrations.",
+      "freePlan": {
+        "exists": true,
+        "summary": "Free forever, no card. Unlimited links, 1 featured link, email/phone sign-ups, QR code, 28 days of analytics, 1,000 Instagram auto-replies/month. Free items only (no paid products); Linktree footer stays; no custom domain on any plan."
+      },
+      "id": "linktree",
+      "name": "Linktree",
+      "officialUrl": "https://linktr.ee",
+      "source": "linktr.ee/s/pricing + help center (reads Oct–Dec 2026)",
+      "watchOut": "Analytics history is short on Free (28 days) and paid selling starts at Pro ($17/mo); every page stays on a linktr.ee address."
+    },
+    {
+      "affiliate": {
+        "status": "neutral",
+        "url": "https://later.com"
+      },
+      "bestFor": "Turning each post into a tappable tile that opens its own link — best if you already schedule with Later.",
+      "category": "bio-link",
+      "firstPaid": "Starter $25/mo ($18.75 billed yearly): removes the Later banner, 1 year of click data, custom SEO title and UTM values. Growth $50/mo ($37.50 yearly): 2 Link in Bio pages. Scale $110/mo ($82.50 yearly): 6 pages, 2 years of click data.",
+      "freePlan": {
+        "exists": true,
+        "summary": "Help-center Free tier: page at linkin.bio/yourname mirroring your Instagram/TikTok grid, unlimited buttons, featured banner/media, email form, Later-branded banner on the page, 3 months of click data, default UTM values. The public pricing page shows only paid plans with a 14-day trial."
+      },
+      "id": "later-linkinbio",
+      "name": "Later Link in Bio (Linkin.bio)",
+      "officialUrl": "https://later.com",
+      "source": "later.com/pricing + help.later.com (reads Nov–Dec 2026)",
+      "watchOut": "Not sold standalone: it comes with Later scheduling plans, and removing the banner needs Starter."
+    }
+  ]
+}

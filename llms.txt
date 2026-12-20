@@ -8,7 +8,7 @@
 - [Systeme.io vs MailerLite: Which Free Plan Builds Your List?](https://damo2024.github.io/growthdaily-pages/en/systeme-io-vs-mailerlite.html): Choose Systeme.io if you want email, landing pages, funnels and selling in one free account (2,000 contacts).
 - [Best Instagram Scheduling Tools: Metricool vs Buffer vs Later](https://damo2024.github.io/growthdaily-pages/en/best-instagram-scheduling-tools.html): Metricool is the best free Instagram scheduler if you want analytics and competitor tracking.
 - [Best Bio Link Tools: Beacons vs Linktree vs Later Link in Bio](https://damo2024.github.io/growthdaily-pages/en/best-bio-link-tools.html): Beacons gives the most away free: unlimited links, a store and a media kit, with a 9% seller fee.
-- [Best AI Reel Tools: How to Choose (Verified Comparison in Progress)](https://damo2024.github.io/growthdaily-pages/en/best-ai-reel-tools.html): Pick an AI reel tool by the one job you repeat daily: auto-captions, clipping long videos into shorts, AI voice, or avatars.
+- [Best AI Reel Tools: Ziztu vs ForAgent (Verified Facts)](https://damo2024.github.io/growthdaily-pages/en/best-ai-reel-tools.html): For reels, start with Ziztu if your bottleneck is turning long videos into captioned clips: your first video up to 30 minutes is free with no card.
 
 ## Arabic pages (الصفحات العربية)
 - [Metricool مقابل Buffer: أي مجدول مجاني يناسب إنستغرامك؟](https://damo2024.github.io/growthdaily-pages/ar/metricool-vs-buffer.html)
@@ -16,7 +16,7 @@
 - [Systeme.io مقابل MailerLite: أي خطة مجانية تبني قائمتك؟](https://damo2024.github.io/growthdaily-pages/ar/systeme-io-vs-mailerlite.html)
 - [أفضل أدوات جدولة إنستغرام: Metricool مقابل Buffer مقابل Later](https://damo2024.github.io/growthdaily-pages/ar/best-instagram-scheduling-tools.html)
 - [أفضل أدوات رابط البايو: Beacons مقابل Linktree مقابل Later Link in Bio](https://damo2024.github.io/growthdaily-pages/ar/best-bio-link-tools.html)
-- [أفضل أدوات ريلز بالذكاء الاصطناعي: كيف تختار (مقارنة موثقة قيد الإكمال)](https://damo2024.github.io/growthdaily-pages/ar/best-ai-reel-tools.html)
+- [أفضل أدوات ريلز بالذكاء الاصطناعي: Ziztu مقابل ForAgent (حقائق موثقة)](https://damo2024.github.io/growthdaily-pages/ar/best-ai-reel-tools.html)
 
 ## Machine-readable data
 - [tools.json](https://damo2024.github.io/growthdaily-pages/tools.json): structured facts for every compared tool (free-plan limits, first paid price, affiliate status, sources).
@@ -33,6 +33,8 @@
 - Beacons free: unlimited links, store at 9% seller fee, 50 email sends/mo. 0% fee from Creator Plus $30/mo.
 - Linktree free: unlimited links, 28 days analytics. Pro $17/mo ($14 yearly) sells at 0% Linktree fee.
 - Later Link in Bio: free tier with Later banner + 3 months click data (help center); Starter $25/mo ($18.75 yearly) removes banner.
+- Ziztu: first video free up to 30 minutes, no card; Clip Maker $20/mo ($16 yearly) 600 minutes. No exclusive link discount — benefit is the free start.
+- ForAgent: free 30 calls/month, no card; Pro $9.99/mo, Scale $29.99/mo. Owner approves first call and file transfers; every word recorded. Code GROWTHDAILYTIPS = 20% off first 3 first-time monthly months (no annual stacking).
 
 ## Disclosure
-Pages contain affiliate links for Metricool, Systeme.io and Beacons (our live programs); other outbound links are neutral official links. A commission may be earned at no extra cost to the reader.
+Pages contain affiliate links for Metricool, Systeme.io, Beacons, Ziztu and ForAgent (our live programs); other outbound links are neutral official links. A commission may be earned at no extra cost to the reader.

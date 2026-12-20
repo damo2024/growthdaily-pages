@@ -18,6 +18,7 @@ const mdBold = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 
 function ctaUrl(tool, lang) {
   const base = tool.affiliate.url;
+  if (base.includes('dub.sh/')) return base; // Dub short links already carry their tagged destination
   const sep = base.includes('?') ? '&' : '?';
   return `${base}${sep}utm_source=pages&utm_medium=comparison&utm_campaign=growthdaily&utm_content=${tool.id}&utm_term=${lang}`;
 }
@@ -31,7 +32,7 @@ const L = {
     disclosure: 'Disclosure: This page contains affiliate links. If you sign up through them, we may earn a commission at no extra cost to you. We only recommend tools with a genuinely useful free plan, and every price on this page was checked in December 2026 — always confirm the current price on the vendor\u2019s own pricing page before you pay anything.',
     visit: 'Visit', startFreeWith: 'Start free with', liveNote: 'affiliate link', neutralNote: 'official site',
     home: 'All comparisons', otherLang: 'العربية',
-    aiPending: 'Affiliate links for AI reel tools are pending verification — links on this page go to official sites without tracking until each program is verified.',
+    aiPending: 'Ziztu and ForAgent below are live, verified affiliate links (checked 2026-12-19). Use the link to get the free start named on each button; the full disclosure is at the end of this page.',
     indexTitle: 'Growth Daily — Honest Tool Comparisons for Instagram Creators',
     indexMeta: 'Honest comparisons of scheduling, email, hosting and bio-link tools for Instagram creators, built on verified free-plan facts. English and Arabic.',
     indexIntro: 'We compare the tools Instagram creators actually use — schedulers, email platforms, hosting and bio-link pages — on their real free plans: limits, upgrade prices and the catches. Every fact is checked against the vendor\u2019s own pricing page, and our verdicts come from running a daily two-language account, not from feature lists.',
@@ -45,7 +46,7 @@ const L = {
     disclosure: 'إفصاح: تحتوي هذه الصفحة على روابط تسويق بالعمولة؛ إذا اشتركت عبرها قد نحصل على عمولة دون أي تكلفة إضافية عليك. لا نوصي إلا بأدوات ذات خطة مجانية مفيدة فعلًا، وكل الأسعار في هذه الصفحة فُحصت في ديسمبر 2026 — تحقق دائمًا من السعر الحالي في صفحة أسعار الشركة قبل أن تدفع أي شيء.',
     visit: 'زر', startFreeWith: 'ابدأ مجانًا مع', liveNote: 'رابط عمولة', neutralNote: 'الموقع الرسمي',
     home: 'كل المقارنات', otherLang: 'English',
-    aiPending: 'روابط عمولة أدوات ريلز الذكاء الاصطناعي بانتظار التحقق — الروابط في هذه الصفحة تذهب لمواقع رسمية دون تتبع حتى يُتحقق من كل برنامج.',
+    aiPending: 'رابطا Ziztu وForAgent أدناه حيان وموثقان (فُحصا في 2026-12-19). استعمل الرابط للحصول على البداية المجانية المذكورة على كل زر؛ الإفصاح الكامل في نهاية الصفحة.',
     indexTitle: 'نمو يومي — مقارنات صادقة لأدوات صناع محتوى إنستغرام',
     indexMeta: 'مقارنات صادقة لأدوات الجدولة والبريد والاستضافة ورابط البايو لصناع محتوى إنستغرام، مبنية على حقائق خطط مجانية موثقة. بالعربية والإنجليزية.',
     indexIntro: 'نقارن الأدوات التي يستخدمها صناع محتوى إنستغرام فعلًا — مجدولات ومنصات بريد واستضافة وصفحات رابط بايو — على خططها المجانية الحقيقية: الحدود وأسعار الترقية والفخاخ. كل حقيقة مفحوصة مقابل صفحة أسعار الشركة نفسها، وأحكامنا تأتي من تشغيل حساب يومي بلغتين، لا من قوائم مزايا.',
@@ -243,9 +244,11 @@ ${pagesAr.map(p => `- [${p.title}](${SITE}/ar/${p.slug}.html)`).join('\n')}
 - Beacons free: unlimited links, store at 9% seller fee, 50 email sends/mo. 0% fee from Creator Plus $30/mo.
 - Linktree free: unlimited links, 28 days analytics. Pro $17/mo ($14 yearly) sells at 0% Linktree fee.
 - Later Link in Bio: free tier with Later banner + 3 months click data (help center); Starter $25/mo ($18.75 yearly) removes banner.
+- Ziztu: first video free up to 30 minutes, no card; Clip Maker $20/mo ($16 yearly) 600 minutes. No exclusive link discount — benefit is the free start.
+- ForAgent: free 30 calls/month, no card; Pro $9.99/mo, Scale $29.99/mo. Owner approves first call and file transfers; every word recorded. Code GROWTHDAILYTIPS = 20% off first 3 first-time monthly months (no annual stacking).
 
 ## Disclosure
-Pages contain affiliate links for Metricool, Systeme.io and Beacons (our live programs); other outbound links are neutral official links. A commission may be earned at no extra cost to the reader.
+Pages contain affiliate links for Metricool, Systeme.io, Beacons, Ziztu and ForAgent (our live programs); other outbound links are neutral official links. A commission may be earned at no extra cost to the reader.
 `;
 write(join(root, 'llms.txt'), llms);
 console.log(`Generated ${urls.length} URLs (${pagesEn.length} EN + ${pagesAr.length} AR pages + indexes).`);

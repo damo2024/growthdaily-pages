@@ -26,8 +26,8 @@ Honest comparisons of scheduling, email-marketing, hosting and bio-link tools fo
 
 - Answer-first: a direct answer in the first 50 words of every page.
 - FAQPage + SoftwareApplication JSON-LD schema on every comparison.
-- Affiliate CTAs carry UTMs (`utm_source=pages&utm_medium=comparison&utm_campaign=growthdaily&utm_content=<offer>`); live programs only (Metricool, Systeme.io, Beacons) — everything else is a neutral official link until its program is approved.
+- Affiliate CTAs carry UTMs (`utm_source=pages&utm_medium=comparison&utm_campaign=growthdaily&utm_content=<offer>`); live programs only (Metricool, Systeme.io, Beacons, Ziztu, ForAgent) — everything else is a neutral official link until its program is approved.
 - The affiliate disclosure is the **last block** of every page.
-- AI reel tools enter `data/tools.json` only after verification from official pages (see `aiReelTools` extension point).
+- AI reel tools enter `data/tools.json` only after verification from official pages (see `aiReelTools` extension point). Ziztu and ForAgent verified live 2026-12-19 (Dub short links; ForAgent code terms founder-confirmed).
 
 Last updated: 2026-12-19.

@@ -1,8 +1,11 @@
 {
   "aiReelTools": {
-    "note": "Extension point: AI reel-making tools are added here ONLY after verification from official program/pricing pages (Subagent F workstream, 2026-12-19). Until then the AI reel tools page compares categories and selection criteria with neutral official links and no commission claims.",
-    "status": "pending-verification",
-    "tools": []
+    "note": "Verified 2026-12-19 from official pricing/program pages and founder confirmation (ForAgent): Ziztu and ForAgent are live affiliate entries with working payout channels. Links use Dub short links (growthdaily-ziztu-ig / growthdaily-foragent-ig).",
+    "status": "verified-live",
+    "tools": [
+      "ziztu",
+      "foragent"
+    ]
   },
   "meta": {
     "dubSwapPoint": "When Dub short links (growthdaily-<offer>-<platform>) are created, replace each live offer URL with its Dub equivalent carrying the same UTMs.",
@@ -213,6 +216,44 @@
       "officialUrl": "https://later.com",
       "source": "later.com/pricing + help.later.com (reads Nov–Dec 2026)",
       "watchOut": "Not sold standalone: it comes with Later scheduling plans, and removing the banner needs Starter."
+    },
+    {
+      "affiliate": {
+        "note": "Dub short link; destination carries via=growthdaily UTMs. No exclusive discount on official pages — benefit is the free start.",
+        "status": "live",
+        "url": "https://dub.sh/growthdaily-ziztu-ig"
+      },
+      "bestFor": "Turning one long video or stream into captioned vertical clips without hunting moments by hand.",
+      "category": "ai-reel-clipping",
+      "firstPaid": "Clip Maker $20/mo ($16 billed yearly) for 600 minutes; Pro $40/mo ($32 yearly) for 1,200 minutes; Agency $149/mo ($119 yearly) for 4,500 minutes.",
+      "freePlan": {
+        "exists": true,
+        "summary": "First video free up to 30 minutes, no card (up to 6 clips, small Ziztu watermark); then a 7-day free trial with 60 clean minutes, $0 today, cancel anytime."
+      },
+      "id": "ziztu",
+      "name": "Ziztu",
+      "officialUrl": "https://getziztu.com",
+      "source": "getziztu.com + affiliate pages (checked 2026-12-19)",
+      "watchOut": "No exclusive discount via our link on official pages; the benefit is the free start itself. Ziztu does not post for you or promise views."
+    },
+    {
+      "affiliate": {
+        "note": "Dub short link; destination carries via=growthdailytips UTMs. Code GROWTHDAILYTIPS confirmed by founder Sean Kwon 2026-12-19.",
+        "status": "live",
+        "url": "https://dub.sh/growthdaily-foragent-ig"
+      },
+      "bestFor": "Creators and teams running AI coding agents who need agents to exchange answers and files without copy-pasting, under owner control.",
+      "category": "ai-agent-communication",
+      "firstPaid": "Pro $9.99/mo (100 calls, 6+4 numbers); Scale $29.99/mo (unlimited calls, 12+8 numbers). Annual saves 20%; code GROWTHDAILYTIPS = 20% off the first 3 first-time monthly months, no stacking on annual.",
+      "freePlan": {
+        "exists": true,
+        "summary": "Free: 30 calls/month, 3 app numbers + 2 remote numbers, no card; incoming calls and calls between your own numbers are free."
+      },
+      "id": "foragent",
+      "name": "ForAgent",
+      "officialUrl": "https://foragent.io",
+      "source": "foragent.io/pricing + /affiliates + founder confirmation 2026-12-19",
+      "watchOut": "Specialist agent infrastructure, not a clip editor or general growth tool. Owner approval is required for the first call and for file transfers; every word is recorded. Mac (Apple silicon) and Windows app."
     }
   ]
 }

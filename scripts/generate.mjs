@@ -35,7 +35,7 @@ const L = {
     aiPending: 'Ziztu, ForAgent and Motion below are live, verified affiliate links (checked 2026-12-21). Use the link to get the free start named on each button; the full disclosure is at the end of this page.',
     indexTitle: 'Growth Daily — Honest Tool Comparisons for Instagram Creators',
     indexMeta: 'Honest comparisons of email-marketing platforms, bio-link tools and AI reel tools for Instagram creators, built on verified free-plan facts. English and Arabic.',
-    indexIntro: 'We compare the tools Instagram creators actually use — schedulers, email platforms, hosting and bio-link pages — on their real free plans: limits, upgrade prices and the catches. Every fact is checked against the vendor\u2019s own pricing page, and our verdicts come from running a daily two-language account, not from feature lists.',
+    indexIntro: 'We compare the tools Instagram creators actually use — email-marketing platforms, bio-link pages and AI reel tools — on their real free plans: limits, upgrade prices and the catches. Every fact is checked against the vendor\u2019s own pricing page, and our verdicts come from running a daily two-language account, not from feature lists.',
     read: 'Read the comparison'
   },
   ar: {
@@ -49,7 +49,7 @@ const L = {
     aiPending: 'روابط Ziztu وForAgent وMotion أدناه حية وموثقة (فُحصت في 2026-12-21). استعمل الرابط للحصول على البداية المجانية المذكورة على كل زر؛ الإفصاح الكامل في نهاية الصفحة.',
     indexTitle: 'نمو يومي — مقارنات صادقة لأدوات صناع محتوى إنستغرام',
     indexMeta: 'مقارنات صادقة لأدوات الجدولة والبريد والاستضافة ورابط البايو لصناع محتوى إنستغرام، مبنية على حقائق خطط مجانية موثقة. بالعربية والإنجليزية.',
-    indexIntro: 'نقارن الأدوات التي يستخدمها صناع محتوى إنستغرام فعلًا — مجدولات ومنصات بريد واستضافة وصفحات رابط بايو — على خططها المجانية الحقيقية: الحدود وأسعار الترقية والفخاخ. كل حقيقة مفحوصة مقابل صفحة أسعار الشركة نفسها، وأحكامنا تأتي من تشغيل حساب يومي بلغتين، لا من قوائم مزايا.',
+    indexIntro: 'نقارن الأدوات التي يستخدمها صناع محتوى إنستغرام فعلًا — منصات التسويق بالبريد الإلكتروني وصفحات روابط السيرة وأدوات الريلز بالذكاء الاصطناعي — على خططها المجانية الحقيقية: الحدود وأسعار الترقية والفخاخ. كل حقيقة مفحوصة مقابل صفحة أسعار الشركة نفسها، وأحكامنا تأتي من تشغيل حساب يومي بلغتين، لا من قوائم مزايا.',
     read: 'اقرأ المقارنة'
   }
 };
